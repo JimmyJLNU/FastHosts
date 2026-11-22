@@ -22128,6 +22128,37 @@
 149.248.18.155  cdnvideo.sinovision.net
 # sinovision End
 
+# skykiwi Start
+47.236.87.129 skykiwi.com
+47.236.87.129 d.skykiwi.com
+47.236.87.129 i.skykiwi.com
+47.236.177.50 o.skykiwi.com
+47.236.87.129 em.skykiwi.com
+47.236.87.129 go.skykiwi.com
+47.84.180.14  bbs.skykiwi.com
+47.236.87.129 ent.skykiwi.com
+47.236.87.129 wap.skykiwi.com
+47.245.101.70 bbsm.skykiwi.com
+47.236.87.129 chch.skykiwi.com
+47.236.87.129 cms7.skykiwi.com
+47.236.87.129 news.skykiwi.com
+47.245.101.70 m.go.skykiwi.com
+47.236.87.129 china.skykiwi.com
+47.236.87.129 imedu.skykiwi.com
+47.236.87.129 money.skykiwi.com
+47.236.87.129 opage.skykiwi.com
+47.236.87.129 welly.skykiwi.com
+47.236.156.35 estate.skykiwi.com
+47.236.87.129 people.skykiwi.com
+47.245.101.70 mobile.skykiwi.com
+47.236.87.129 friends.skykiwi.com
+47.236.156.35 dingdang.skykiwi.com
+8.219.134.140 passport.skykiwi.com
+47.236.87.129 politics.skykiwi.com
+47.84.180.14  forum-web.skykiwi.com
+47.236.156.35 shop.dingdang.skykiwi.com
+# skykiwi End
+
 # thsrc Start
 203.66.35.4     en.thsrc.com.tw
 203.66.35.5     en.thsrc.com.tw
@@ -22499,10 +22530,12 @@
 172.67.133.190  www.996.icu
 18.162.140.230  e123.hk
 18.162.140.230  www.e123.hk
-45.197.102.33   sc.news.gov.hk
-103.237.100.214 sc.news.gov.hk
-45.197.102.33   www.news.gov.hk
-103.237.100.214 www.news.gov.hk
+104.18.0.165    sc.news.gov.hk
+104.18.1.165    sc.news.gov.hk
+115.84.65.184   sc.news.gov.hk
+104.18.0.165    www.news.gov.hk
+104.18.1.165    www.news.gov.hk
+115.84.65.184   www.news.gov.hk
 146.75.48.144   www.gov.uk
 146.75.52.144   www.gov.uk
 151.101.0.144   www.gov.uk
@@ -22556,11 +22589,13 @@
 74.112.186.144  m.box.com
 74.112.186.144  app.box.com
 74.112.186.144  quantum.app.box.com
+117.52.115.89   jtbc.joins.com
 23.15.140.222   www3.nhk.or.jp
 163.49.35.137   newsdig.tbs.co.jp
 47.239.106.106  laoziliao.net
 47.239.106.106  www.laoziliao.net
-59.151.136.189  www.microsoft.com
+210.57.93.226   www.microsoft.com
+203.235.96.229  www.microsoft.com
 210.71.227.210  olympics.com
 210.71.227.216  olympics.com
 203.69.138.19   www.olympics.com
