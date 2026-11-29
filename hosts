@@ -1,3 +1,25 @@
+# Copyright (c) 1993-2009 Microsoft Corp.
+#
+# This is a sample HOSTS file used by Microsoft TCP/IP for Windows.
+#
+# This file contains the mappings of IP addresses to host names. Each
+# entry should be kept on an individual line. The IP address should
+# be placed in the first column followed by the corresponding host name.
+# The IP address and the host name should be separated by at least one
+# space.
+#
+# Additionally, comments (such as these) may be inserted on individual
+# lines or following the machine name denoted by a '#' symbol.
+#
+# For example:
+#
+#      102.54.94.97     rhino.acme.com       # source server
+#       38.25.63.10     x.acme.com           # x client host
+
+# localhost name resolution is handled within DNS itself.
+#	127.0.0.1       localhost
+#	::1             localhost
+
 127.0.0.1 localhost
 
 # Archive Start
@@ -16089,48 +16111,65 @@
 # CNN End
 
 # Singtao Start
-47.89.66.57    hd.stheadline.com
-47.89.66.61    hd.stheadline.com
-39.125.80.38   hd.stheadline.com
-104.22.12.216  std.stheadline.com
-104.22.13.216  std.stheadline.com
-172.67.27.248  std.stheadline.com
-104.22.12.216  pop.stheadline.com
-104.22.13.216  pop.stheadline.com
-172.67.27.248  pop.stheadline.com
-104.26.14.193  singtao.ca
-104.26.15.193  singtao.ca
-104.26.14.193  m.singtao.ca
-104.26.15.193  m.singtao.ca
-104.26.14.193  www.singtao.ca
-104.26.15.193  www.singtao.ca
-104.26.14.193  api.singtao.ca
-104.26.15.193  api.singtao.ca
-104.26.14.193  api2.singtao.ca
-104.26.15.193  api2.singtao.ca
-104.26.14.193  ccue.singtao.ca
-104.26.15.193  ccue.singtao.ca
-104.26.14.193  dushi.singtao.ca
-104.26.15.193  dushi.singtao.ca
-104.26.14.193  media.singtao.ca
-104.26.15.193  media.singtao.ca
-104.26.14.193  elitegen.singtao.ca
-104.26.15.193  elitegen.singtao.ca
-104.26.14.193  media-proc.singtao.ca
-104.26.15.193  media-proc.singtao.ca
-192.169.175.13 singtao.tv
-192.169.175.13 www.singtao.tv
-104.20.33.141  singtaousa.com
-172.66.157.44  singtaousa.com
-104.20.33.141  www.singtaousa.com
-172.66.157.44  www.singtaousa.com
-52.24.53.201   epaper.singtaousa.com
-54.68.255.164  epaper.singtaousa.com
-16.145.192.187 epaper.singtaousa.com
-104.20.33.141  displayad.singtaousa.com
-172.66.157.44  displayad.singtaousa.com
-104.20.33.141  classified.singtaousa.com
-172.66.157.44  classified.singtaousa.com
+104.18.26.58    stheadline.com
+104.18.27.58    stheadline.com
+104.18.26.58    hd.stheadline.com
+104.18.27.58    hd.stheadline.com
+104.18.26.58    std.stheadline.com
+104.18.27.58    std.stheadline.com
+104.18.26.58    pop.stheadline.com
+104.18.27.58    pop.stheadline.com
+104.18.26.58    www.stheadline.com
+104.18.27.58    www.stheadline.com
+104.18.26.58    paper.stheadline.com
+104.18.27.58    paper.stheadline.com
+163.181.254.181 racing.stheadline.com
+163.181.254.182 racing.stheadline.com
+163.181.254.183 racing.stheadline.com
+163.181.254.184 racing.stheadline.com
+163.181.254.185 racing.stheadline.com
+163.181.254.186 racing.stheadline.com
+163.181.254.187 racing.stheadline.com
+163.181.254.188 racing.stheadline.com
+104.18.26.58    eastweek.stheadline.com
+104.18.27.58    eastweek.stheadline.com
+104.18.26.58    stepaper.stheadline.com
+104.18.27.58    stepaper.stheadline.com
+104.18.26.58    stepaper2.stheadline.com
+104.18.27.58    stepaper2.stheadline.com
+104.26.14.193   singtao.ca
+104.26.15.193   singtao.ca
+104.26.14.193   m.singtao.ca
+104.26.15.193   m.singtao.ca
+104.26.14.193   www.singtao.ca
+104.26.15.193   www.singtao.ca
+104.26.14.193   api.singtao.ca
+104.26.15.193   api.singtao.ca
+104.26.14.193   api2.singtao.ca
+104.26.15.193   api2.singtao.ca
+104.26.14.193   ccue.singtao.ca
+104.26.15.193   ccue.singtao.ca
+104.26.14.193   dushi.singtao.ca
+104.26.15.193   dushi.singtao.ca
+104.26.14.193   media.singtao.ca
+104.26.15.193   media.singtao.ca
+104.26.14.193   elitegen.singtao.ca
+104.26.15.193   elitegen.singtao.ca
+104.26.14.193   media-proc.singtao.ca
+104.26.15.193   media-proc.singtao.ca
+192.169.175.13  singtao.tv
+192.169.175.13  www.singtao.tv
+104.20.33.141   singtaousa.com
+172.66.157.44   singtaousa.com
+104.20.33.141   www.singtaousa.com
+172.66.157.44   www.singtaousa.com
+52.24.53.201    epaper.singtaousa.com
+54.68.255.164   epaper.singtaousa.com
+16.145.192.187  epaper.singtaousa.com
+104.20.33.141   displayad.singtaousa.com
+172.66.157.44   displayad.singtaousa.com
+104.20.33.141   classified.singtaousa.com
+172.66.157.44   classified.singtaousa.com
 # Singtao End
 
 # Sanmin Start
@@ -22594,8 +22633,6 @@
 163.49.35.137   newsdig.tbs.co.jp
 47.239.106.106  laoziliao.net
 47.239.106.106  www.laoziliao.net
-210.57.93.226   www.microsoft.com
-203.235.96.229  www.microsoft.com
 210.71.227.210  olympics.com
 210.71.227.216  olympics.com
 203.69.138.19   www.olympics.com
@@ -22879,6 +22916,13 @@
 172.64.155.209  chatgpt.com
 104.18.32.47    www.chatgpt.com
 172.64.155.209  www.chatgpt.com
+64.239.109.1    learn.chatgpt.com
+64.239.109.65   learn.chatgpt.com
+64.239.123.65   learn.chatgpt.com
+64.239.109.129  learn.chatgpt.com
+64.239.109.193  learn.chatgpt.com
+64.239.123.129  learn.chatgpt.com
+64.239.123.193  learn.chatgpt.com
 172.66.0.243    api.openai.com
 162.159.140.245 api.openai.com
 104.18.37.228   chat.openai.com
