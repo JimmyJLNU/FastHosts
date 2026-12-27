@@ -736,6 +736,11 @@
 203.66.35.109 www.cepp.gov.tw
 # TW CBC End
 
+# TW CDIC Start
+203.66.204.81 web.cdic.gov.tw
+203.66.204.81 www.cdic.gov.tw
+# TW CDIC End
+
 # TW FSC Start
 203.66.34.3   www.fsc.gov.tw
 203.66.32.11  www.fsc.gov.tw
@@ -5714,10 +5719,7 @@
 117.25.139.69   mwhois.chinaz.com
 36.248.216.134  mwhois.chinaz.com
 139.209.32.12   video.jlsy.gov.cn
-8.160.215.13    www.qiuwenbaike.cn
-8.160.215.86    www.qiuwenbaike.cn
-8.147.229.151   www.qiuwenbaike.cn
-8.147.229.152   www.qiuwenbaike.cn
+203.86.123.153  www.chinatelecom-h.com
 203.69.141.9    upos-hz-mirrorakam.akamaized.net
 203.69.141.35   upos-hz-mirrorakam.akamaized.net
 128.22.12.144   upos-hz-mirrorakam.akamaized.net
@@ -15800,20 +15802,13 @@
 # NBC News Start
 44.219.25.60    nbcnews.com
 34.206.62.195   nbcnews.com
-23.208.81.28    www.nbcnews.com
-23.211.229.70   www.nbcnews.com
-23.35.223.128   www.nbcnews.com
-13.35.35.3      activate.nbcnews.com
-13.35.35.10     activate.nbcnews.com
-18.67.51.80     activate.nbcnews.com
-13.225.103.41   activate.nbcnews.com
-13.225.103.60   activate.nbcnews.com
-13.225.103.114  activate.nbcnews.com
-143.204.126.30  activate.nbcnews.com
-118.214.242.228 nodeassets.nbcnews.com
-23.208.81.28    podcastfeeds.nbcnews.com
-23.211.229.70   podcastfeeds.nbcnews.com
-23.35.223.128   podcastfeeds.nbcnews.com
+175.99.113.77   www.nbcnews.com
+210.57.91.102   www.nbcnews.com
+122.155.247.176 www.nbcnews.com
+23.47.147.2     nodeassets.nbcnews.com
+175.99.113.77   podcastfeeds.nbcnews.com
+210.57.91.102   podcastfeeds.nbcnews.com
+122.155.247.176 podcastfeeds.nbcnews.com
 # NBC News End
 
 # NTD Start
@@ -17824,24 +17819,24 @@
 # Washingtonpost End
 
 # Washingtontimes Start
-3.227.162.85  washtimes.com
-34.231.66.176 washtimes.com
-3.227.162.85  www.washtimes.com
-34.231.66.176 www.washtimes.com
-104.26.10.235 media.washtimes.com
-104.26.11.235 media.washtimes.com
-104.26.10.235 twt-media.washtimes.com
-104.26.11.235 twt-media.washtimes.com
-104.26.10.235 twt-thumbs.washtimes.com
-104.26.11.235 twt-thumbs.washtimes.com
-3.227.162.85  washingtontimes.com
-34.231.66.176 washingtontimes.com
-104.22.58.64  m.washingtontimes.com
-104.22.59.64  m.washingtontimes.com
-104.22.58.64  amp.washingtontimes.com
-104.22.59.64  amp.washingtontimes.com
-104.22.58.64  www.washingtontimes.com
-104.22.59.64  www.washingtontimes.com
+3.231.199.44   washtimes.com
+3.227.164.100  washtimes.com
+3.231.199.44   www.washtimes.com
+3.227.164.100  www.washtimes.com
+104.26.10.235  media.washtimes.com
+104.26.11.235  media.washtimes.com
+104.26.10.235  twt-media.washtimes.com
+104.26.11.235  twt-media.washtimes.com
+104.26.10.235  twt-thumbs.washtimes.com
+104.26.11.235  twt-thumbs.washtimes.com
+3.231.199.44   washingtontimes.com
+3.227.164.100  washingtontimes.com
+104.20.45.76   m.washingtontimes.com
+172.66.169.245 m.washingtontimes.com
+104.20.45.76   amp.washingtontimes.com
+172.66.169.245 amp.washingtontimes.com
+104.20.45.76   www.washingtontimes.com
+172.66.169.245 www.washingtontimes.com
 # Washingtontimes End
 
 # Foreign Affairs Start
@@ -22614,6 +22609,87 @@
 172.67.195.77  investors.rumble.com
 # rumble End
 
+# Technews Start
+3.173.238.44   technews.tw
+3.173.238.88   technews.tw
+3.173.238.107  technews.tw
+3.173.238.129  technews.tw
+54.239.163.3   ccc.technews.tw
+54.239.163.15  ccc.technews.tw
+54.239.163.16  ccc.technews.tw
+54.239.163.23  ccc.technews.tw
+54.249.96.246  info.technews.tw
+99.86.195.67   finance.technews.tw
+99.86.195.72   finance.technews.tw
+99.86.195.101  finance.technews.tw
+99.86.195.127  finance.technews.tw
+3.173.254.6    infosecu.technews.tw
+3.173.254.24   infosecu.technews.tw
+3.173.254.37   infosecu.technews.tw
+3.173.254.121  infosecu.technews.tw
+# Technews End
+
+# MoneyDJ Start
+210.66.210.14  moneydj.com
+210.17.21.214  m.moneydj.com
+210.66.210.14  m.moneydj.com
+210.66.210.14  tv.moneydj.com
+60.199.219.70  xa.moneydj.com
+210.17.21.236  aia.moneydj.com
+210.66.210.12  aia.moneydj.com
+210.17.21.214  pad.moneydj.com
+210.66.210.14  pad.moneydj.com
+210.17.21.209  jpc.moneydj.com
+210.66.210.13  jpc.moneydj.com
+210.17.21.236  ktb.moneydj.com
+210.66.210.12  ktb.moneydj.com
+210.17.21.236  tbb.moneydj.com
+210.66.210.12  tbb.moneydj.com
+210.17.21.236  tgl.moneydj.com
+210.66.210.11  tgl.moneydj.com
+210.17.21.214  www.moneydj.com
+210.66.210.14  www.moneydj.com
+3.222.29.240   blog.moneydj.com
+34.102.177.198 news.moneydj.com
+210.17.21.236  chubb.moneydj.com
+210.66.210.12  chubb.moneydj.com
+210.17.21.236  mlibk.moneydj.com
+210.66.210.12  mlibk.moneydj.com
+210.17.21.234  store.moneydj.com
+210.66.194.80  store3.moneydj.com
+210.66.210.18  secure.moneydj.com
+210.66.210.110 wwwuat.moneydj.com
+210.17.21.236  bokfund.moneydj.com
+210.66.210.11  bokfund.moneydj.com
+210.17.21.236  chbfund.moneydj.com
+210.66.210.11  chbfund.moneydj.com
+210.17.21.236  kgibank.moneydj.com
+210.66.210.11  kgibank.moneydj.com
+210.17.21.236  tcbbank.moneydj.com
+210.66.210.11  tcbbank.moneydj.com
+210.17.21.236  concords.moneydj.com
+210.66.210.12  concords.moneydj.com
+210.17.21.236  cotabank.moneydj.com
+210.66.210.12  cotabank.moneydj.com
+210.17.21.236  feibbank.moneydj.com
+210.66.210.12  feibbank.moneydj.com
+210.17.21.236  nextbank.moneydj.com
+210.66.210.11  nextbank.moneydj.com
+210.17.21.230  justdata.moneydj.com
+210.66.194.152 justdata.moneydj.com
+210.66.210.14  racampus.moneydj.com
+210.17.21.236  yuantabank.moneydj.com
+210.66.210.11  yuantabank.moneydj.com
+210.17.21.236  taishinlife.moneydj.com
+210.66.210.11  taishinlife.moneydj.com
+210.17.21.236  tcbbankfund.moneydj.com
+210.66.210.12  tcbbankfund.moneydj.com
+210.17.21.206  megabank-cms.moneydj.com
+210.66.210.47  megabank-cms.moneydj.com
+210.17.21.236  pscnetsecrwd.moneydj.com
+210.66.210.11  pscnetsecrwd.moneydj.com
+# MoneyDJ End
+
 # Others Start
 151.101.66.146  x.com
 151.101.2.146   www.x.com
@@ -23229,12 +23305,27 @@
 104.26.15.115   pgw.worldjournal.com
 104.26.14.115   www.worldjournal.com
 104.26.15.115   www.worldjournal.com
+104.26.6.139    teepr.com
+104.26.7.139    teepr.com
+104.26.6.139    cdn.teepr.com
+104.26.7.139    cdn.teepr.com
+104.26.6.139    www.teepr.com
+104.26.7.139    www.teepr.com
+35.201.142.96   
+
 13.231.87.65    techbang.com
 54.150.200.132  techbang.com
 13.231.87.65    www.techbang.com
 54.150.200.132  www.techbang.com
 13.231.87.65    pcadv.techbang.com
 54.150.200.132  pcadv.techbang.com
+112.121.123.4   businessweekly.com.tw
+112.121.123.4   www.businessweekly.com.tw
+112.121.123.5   member.businessweekly.com.tw
+112.121.123.10  wealth.businessweekly.com.tw
+104.20.29.198   campaign.businessweekly.com.tw
+172.66.165.100  campaign.businessweekly.com.tw
+112.121.123.8   bwlearning.businessweekly.com.tw
 20.195.104.47   ait.org.tw
 18.66.122.112   www.ait.org.tw
 18.66.122.117   www.ait.org.tw
